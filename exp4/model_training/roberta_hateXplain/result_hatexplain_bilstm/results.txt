@@ -1,0 +1,37 @@
+======================================================================
+Ensemble Model: roberta-base + Bi-LSTM
+======================================================================
+
+Training Time: 2025-10-29 20:11:59
+Dataset: ../../dataProcessing/hatexplain_cleaned.csv
+
+FINAL TEST RESULTS:
+----------------------------------------------------------------------
+Accuracy:  0.6834
+Precision: 0.6825
+Recall:    0.6834
+F1 Score:  0.6632
+ROC AUC:   0.7371
+
+HYPERPARAMETERS:
+----------------------------------------------------------------------
+transformer         : roberta-base
+max_length          : 128
+lstm_units          : 128
+dropout             : 0.5
+batch_size          : 32
+epochs              : 7
+learning_rate       : 2e-05
+seed                : 42
+
+======================================================================
+CLASSIFICATION REPORT:
+======================================================================
+               precision    recall  f1-score   support
+
+Non-Offensive     0.6789    0.4106    0.5117      1622
+    Offensive     0.6849    0.8684    0.7658      2393
+
+     accuracy                         0.6834      4015
+    macro avg     0.6819    0.6395    0.6388      4015
+ weighted avg     0.6825    0.6834    0.6632      4015

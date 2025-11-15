@@ -1,0 +1,78 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# Dataset files (if large)
+Dataset/
+# *.csv
+# *.tsv
+*.json
+raw
+results
+
+# Model checkpoints
+*.pt
+*.bin
+*.ckpt
+*.h5
+*.pth
+*.tflite
+*.safetensors
+*.pkl
+vocab.txt
+merges.txt
+
+# HuggingFace model folders
+**/checkpoint-*/
+**/runs/
+**/saved_model/
+**/model_output/
+**/logs/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Output images & confusion matrices
+*.png
+*.jpg
+*.jpeg
+
+# Temporary files
+*.log
+*.tmp
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# models
+# .model_training/*
+
+# Bilstm
+bilstm_results2
+bilstm_results
+glove.6B.300d.txt
+run_bilstm.py
+train_bilstm.py
+train.py
+
+
+# exp3
+exp3
+
+#exp4
+run_all.py

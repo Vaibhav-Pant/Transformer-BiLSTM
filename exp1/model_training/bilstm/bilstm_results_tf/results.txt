@@ -1,0 +1,47 @@
+======================================================================
+Bi-LSTM Model (TensorFlow) - Results
+======================================================================
+
+Training Time: 2025-10-28 19:44:33
+Dataset: ../../olid_preprocessing/processed/olid_clean.csv
+
+FINAL TEST RESULTS:
+----------------------------------------------------------------------
+Accuracy:  0.7443
+Precision: 0.7348
+Recall:    0.7443
+F1 Score:  0.7352
+ROC AUC:   0.7772
+
+HYPERPARAMETERS:
+----------------------------------------------------------------------
+max_length          : 128
+embedding_dim       : 300
+lstm_units          : 256
+dropout             : 0.5
+batch_size          : 32
+epochs              : 4
+learning_rate       : 2e-05
+vocab_size          : 17772
+max_words           : 50000
+seed                : 42
+
+======================================================================
+CLASSIFICATION REPORT:
+======================================================================
+               precision    recall  f1-score   support
+
+Non-Offensive     0.7782    0.8631    0.8184      1768
+    Offensive     0.6477    0.5057    0.5680       880
+
+     accuracy                         0.7443      2648
+    macro avg     0.7130    0.6844    0.6932      2648
+ weighted avg     0.7348    0.7443    0.7352      2648
+
+======================================================================
+CONFUSION MATRIX:
+======================================================================
+                  Predicted
+                  Non-OFF  Offensive
+Actual Non-OFF      1526      242
+       Offensive     435      445

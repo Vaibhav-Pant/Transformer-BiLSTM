@@ -1,0 +1,47 @@
+======================================================================
+Bi-LSTM Model (TensorFlow) - Results
+======================================================================
+
+Training Time: 2025-10-29 02:00:51
+Dataset: ../../../hateXplain_preprocessing/processed/hatexplain_cleaned.csv
+
+FINAL TEST RESULTS:
+----------------------------------------------------------------------
+Accuracy:  0.7171
+Precision: 0.7146
+Recall:    0.7171
+F1 Score:  0.7152
+ROC AUC:   0.7892
+
+HYPERPARAMETERS:
+----------------------------------------------------------------------
+max_length          : 128
+embedding_dim       : 300
+lstm_units          : 256
+dropout             : 0.5
+batch_size          : 32
+epochs              : 10
+learning_rate       : 2e-05
+vocab_size          : 24965
+max_words           : 50000
+seed                : 42
+
+======================================================================
+CLASSIFICATION REPORT:
+======================================================================
+               precision    recall  f1-score   support
+
+Non-Offensive     0.6609    0.6153    0.6373      1622
+    Offensive     0.7509    0.7860    0.7681      2393
+
+     accuracy                         0.7171      4015
+    macro avg     0.7059    0.7007    0.7027      4015
+ weighted avg     0.7146    0.7171    0.7152      4015
+
+======================================================================
+CONFUSION MATRIX:
+======================================================================
+                  Predicted
+                  Non-OFF  Offensive
+Actual Non-OFF       998      624
+       Offensive     512     1881

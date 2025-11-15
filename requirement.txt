@@ -1,0 +1,51 @@
+# ===============================
+# Core Libraries
+# ===============================
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+
+# ===============================
+# Text Preprocessing
+# ===============================
+regex==2024.5.15
+nltk==3.9.1
+emoji==2.14.0
+nlpaug==1.1.11
+
+# ===============================
+# Deep Learning Frameworks
+# ===============================
+torch==2.4.1
+torchvision==0.19.1
+torchaudio==2.4.1
+
+# ===============================
+# Transformer Model Training
+# ===============================
+transformers==4.44.2
+datasets==3.0.1
+evaluate==0.4.3
+accelerate==0.34.2
+
+# ===============================
+# BiLSTM Model Training
+# ===============================
+gensim==4.3.3          # Optional: for pretrained embeddings (e.g., GloVe, Word2Vec)
+tqdm==4.66.4
+# (torch already covers nn, optimizer, etc.)
+
+# ===============================
+# Logging, Visualization, and Utilities
+# ===============================
+loguru==0.7.2
+tensorboard==2.17.1
+matplotlib==3.9.2
+seaborn==0.13.2
+joblib==1.4.2
+
+# ===============================
+# Optional: Experiment Tracking and Configs
+# ===============================
+python-dotenv==1.0.1
+wandb==0.18.3
